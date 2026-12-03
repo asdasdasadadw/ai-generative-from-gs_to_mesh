@@ -5,3 +5,12 @@
 
 !example/lm_cat_gs/fit.npz
 !example/lm_cat_gs/photos.npz
+
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.venv/
+.env
+.env.*
+.DS_Store
