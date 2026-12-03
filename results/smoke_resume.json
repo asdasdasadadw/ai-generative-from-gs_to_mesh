@@ -1,0 +1,20 @@
+{
+  "mode": "direct",
+  "selected": "auto/level22",
+  "ranking": [
+    {
+      "tag": "auto/level22",
+      "adjusted_score": 1.1632651994027792,
+      "intersections": 0
+    }
+  ],
+  "trigger": [],
+  "view_warnings": [],
+  "requested_generations": [
+    "auto"
+  ],
+  "watertight": true,
+  "intersections": 0,
+  "seconds_this_invocation": 30.541751384735107,
+  "mesh_sha256": "508064639cf419b728ad16401c47eaa8de63e00df07c11d4988a3ebf4f27a266"
+}

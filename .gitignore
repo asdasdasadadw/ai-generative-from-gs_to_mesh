@@ -1,0 +1,7 @@
+/trial/
+/depth_trial/
+/benchmark/source/
+/benchmark/data/
+
+!example/lm_cat_gs/fit.npz
+!example/lm_cat_gs/photos.npz

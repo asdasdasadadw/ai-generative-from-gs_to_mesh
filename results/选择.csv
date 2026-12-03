@@ -1,0 +1,18 @@
+﻿c,n,g,sel,multi,budget,asked,views,rejected,bad,water,faces,paint_s,polish_s,scale
+holdout7,米色玩偶,原六件,auto/level22,auto/level22,auto/level22,2,3,0,0,True,303146,18.229932432994246,20.810807466506958,0.9518589866161347
+bear,带翼玩偶,原六件,previous/level39,previous/level39,previous/level39,2,2,6,0,False,357238,19.70542185101658,21.343056201934814,0.8913740062713624
+books,书封局部,原六件,single/level22,auto/level62,auto/level62,1,4,0,0,False,233448,14.346042373217642,14.891252994537354,0.9184820514917375
+teapot,茶壶,原六件,previous/base,previous/base,previous/base,0,4,0,0,False,405856,,35.432053327560425,0.9661258125305177
+doll,长耳玩偶,原六件,previous/base,previous/base,previous/base,0,4,0,0,False,396874,,20.629912614822388,0.9603273099660874
+vase,带把陶罐,原六件,previous/base,previous/base,previous/base,0,4,0,0,False,1216816,,72.80553960800171,0.9427232241630554
+ding,青铜鼎,开发补充,previous/base,previous/base,previous/base,2,3,0,0,False,755696,,54.64093089103699,0.8943143719434733
+sign,折叠警示牌,开发补充,previous/level62,previous/level62,previous/level62,0,4,5,0,False,490576,18.96528228279203,26.623899459838867,0.9435689866542816
+lm_cat,猫摆件 · RGB-D,新物体 · RGB-D,auto/level22,auto/level22,auto/level22,1,4,0,0,False,617236,21.1229346441105,39.34057855606079,1.0
+lm_cat_gs,猫摆件 · 2DGS,新物体 · 2DGS,auto/level22,auto/level22,auto/level22,1,4,0,0,True,640832,21.604394866153598,34.13413214683533,1.0
+lm_duck,玩具鸭 · RGB-D,新物体 · RGB-D,previous/level39,previous/level39,previous/level39,0,4,5,0,True,603004,24.897121041081846,45.03301644325256,1.0
+lm_duck_gs,玩具鸭 · 2DGS,新物体 · 2DGS,previous/level62,previous/level62,previous/level62,0,4,0,0,False,659576,29.547525640577078,40.906394958496094,1.0
+lm_lamp,台灯 · RGB-D,新物体 · RGB-D,previous/base,previous/base,previous/base,1,4,0,0,False,614774,7.1030979584902525,41.135385274887085,1.0
+lm_lamp_gs,台灯 · 2DGS,新物体 · 2DGS,previous/level62,previous/level62,previous/level62,1,4,0,0,False,581724,22.53561723791063,41.558573961257935,1.0
+lm_iron_gs,熨斗 · 2DGS,扩展验证 · 2DGS,auto/level62,auto/level62,auto/level62,1,4,3,0,False,359552,15.831566764973104,33.80298614501953,1.0
+lm_holepuncher_gs,打孔器 · 2DGS,扩展验证 · 2DGS,auto/level39,auto/level39,auto/level39,1,4,2,0,False,959462,30.824044985696673,81.92215871810913,1.0
+lm_benchvise_gs,台钳 · 2DGS,扩展验证 · 2DGS,auto/level22,auto/level22,auto/level22,1,4,0,0,False,629784,20.04002299811691,51.01963448524475,1.0

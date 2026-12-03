@@ -1,0 +1,59 @@
+{
+  "case": "lm_cat_gs",
+  "source": "BOP LM 12 fit RGB-D views, depth-initialized and supervised 2DGS",
+  "revision": "750b2f78ed1093f789086b17ab43fe8517d51aed",
+  "object_id": 6,
+  "license": "CC BY 4.0 per dataset card",
+  "caveat": "Fitting GS depth is rendered median. Evaluation depth remains sensor depth. Masks use BOP annotations. This is paired with the same RGB-D object, not an independent fourth object.",
+  "fit": [
+    "frame_000393",
+    "frame_000455",
+    "frame_001160",
+    "frame_001176",
+    "frame_000897",
+    "frame_000937",
+    "frame_000558",
+    "frame_000276",
+    "frame_000188",
+    "frame_001141",
+    "frame_000850",
+    "frame_000596"
+  ],
+  "eval": [
+    "frame_000044",
+    "frame_000375",
+    "frame_001164",
+    "frame_000943",
+    "frame_000627",
+    "frame_000416"
+  ],
+  "unit_mm": 153.50254065121263,
+  "center_mm": [
+    -14.168351114820712,
+    8.613891458765167,
+    -0.6702090527856726
+  ],
+  "render_archives": [
+    null,
+    "photos.npz"
+  ],
+  "scale": 1.0,
+  "steps": 1800,
+  "points": 30000,
+  "seconds": 42.38442057929933,
+  "fit_valid_depth_coverage": [
+    0.9903862371394839,
+    0.9966423069326487,
+    0.9978183801472593,
+    0.9974603174603175,
+    0.9945669046879851,
+    0.9979736575481256,
+    0.9991749174917491,
+    0.9945872801082544,
+    0.99527983816588,
+    0.9986232216613126,
+    0.9956011730205279,
+    0.9967386873216469
+  ],
+  "peak_gib": 0.0929265022277832
+}
